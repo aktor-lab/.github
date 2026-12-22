@@ -27,7 +27,7 @@ Local AI quants, tuned inference engines, hardware-specific serving recipes, and
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aktor-lab/.github/main/assets/ecosystem-flow-dark.jpg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aktor-lab/.github/main/assets/ecosystem-flow-light.jpg" />
-    <img alt="Aktor Lab Stack: 01 Weights (NVFP4 & FITQ) -> 02 Engines (Basalt & TensorFold) -> 03 Receipts (aktor-verify)" src="https://raw.githubusercontent.com/aktor-lab/.github/main/assets/ecosystem-flow-light.jpg" width="100%" />
+    <img alt="Aktor Lab stack: Basalt and TensorFold run NVFP4 and FITQ weights, and aktor-verify produces receipts." src="https://raw.githubusercontent.com/aktor-lab/.github/main/assets/ecosystem-flow-light.jpg" width="100%" />
   </picture>
 </p>
 
